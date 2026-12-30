@@ -1,0 +1,36 @@
+# Hooks in fifadllzf.xex (the game). FIFA 08's addresses in brackets.
+
+# 40 fps limit in scenes: after "li r4, 40" [0x8227EACC]
+[[midasm_hook]]
+name = "Fifa10CutsceneLimitHook"
+address = 0x8268C4D4
+registers = ["r4"]
+
+# The same limiter with 60 fps (0x8268C768: not seen in use) and with 200 fps (0x8268C7D8: the main loop), after "li r4, ..."
+[[midasm_hook]]
+name = "Fifa10CutsceneLimitHook"
+address = 0x8268C7A0
+registers = ["r4"]
+
+[[midasm_hook]]
+name = "Fifa10CutsceneLimitHook"
+address = 0x8268C8A0
+registers = ["r4"]
+
+# [novblank] sub_8289A490 "set present interval" (variable 0x83A2B5D0), first instruction
+[[midasm_hook]]
+name = "Fifa10PresentIntervalHook"
+address = 0x8289A490
+registers = ["r3"]
+
+# [nospin] the limiter sub_82689DE8, top of its busy loop after "li r11, 256"
+[[midasm_hook]]
+name = "Fifa10SpinWaitHook"
+address = 0x82689E28
+registers = ["r11", "r29"]
+
+# Diagnostics: the fixed-step ticker wait sub_8268A338, after "mflr r12" [0x8227731C]
+[[midasm_hook]]
+name = "Fifa10TickerTraceHook"
+address = 0x8268A33C
+registers = ["r3", "r12"]

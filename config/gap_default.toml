@@ -1,0 +1,29 @@
+# Functions only reached through addresses, pointers in data or lis/addi (tools/py/ptrgap.py). First codegen 23 Dec 2026.
+[functions]
+0x82071898 = { size = 0x8 }  # lis
+0x820AE708 = { size = 0x20 }  # .rdata
+0x820B0888 = { size = 0x14 }  # .rdata
+0x8211C878 = { size = 0x8 }  # .rdata
+0x8211C880 = { size = 0x8 }  # .rdata
+0x8211C888 = { size = 0x8 }  # .rdata
+0x8211C898 = { size = 0x8 }  # .rdata
+0x8211C8A0 = { size = 0x8 }  # .rdata
+0x82121650 = { size = 0x8 }  # .rdata
+0x82121658 = { size = 0x8 }  # .rdata
+0x82121660 = { size = 0x8 }  # .rdata
+0x82121668 = { size = 0x8 }  # .rdata
+0x82121670 = { size = 0x8 }  # .rdata
+0x82121678 = { size = 0x8 }  # .rdata
+0x82121688 = { size = 0x8 }  # .rdata
+0x82121690 = { size = 0x8 }  # .rdata
+0x82121698 = { size = 0x8 }  # .rdata
+0x82121908 = { size = 0x8 }  # .rdata
+0x82121910 = { size = 0x8 }  # .rdata
+0x82121918 = { size = 0x8 }  # .rdata
+0x82121FE8 = { size = 0x18 }  # .rdata
+0x82122E10 = { size = 0x8 }  # .rdata
+0x82123C20 = { size = 0x8 }  # .rdata
+0x82123C28 = { size = 0x8 }  # .rdata
+0x82124118 = { size = 0x8 }  # .rdata
+0x821269D0 = { size = 0x34 }  # .rdata
+0x82135C38 = { size = 0x8 }  # .rdata

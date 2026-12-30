@@ -1,0 +1,4 @@
+# functions without .pdata found by hand (none yet)
+[functions]
+0x82118FF0 = { size = 0x8 }  # tail branch target, before: 4BFFFFCC
+0x821326E0 = { size = 0x28 }  # tail branch target, before: 4BFFFFE4

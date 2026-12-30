@@ -1,0 +1,18 @@
+# FIFA 10 (Xbox 360, Europe, Title ID 454108BC) -> PC, ReXGlue static recompilation.
+# Two program files: default.xex (small launcher) loads fifadllzf.xex (the game). Codegen: codegen.bat.
+
+[project]
+name = "fifa10"
+sdk_version = "0.10.0"
+game_root = "assets"
+
+[entrypoint]
+file_path = "assets/default.xex"
+out_directory_path = "generated/default"
+includes = ["config/functions.toml", "config/gap_default.toml"]
+
+[[modules]]
+guest_path = "fifadllzf.xex"
+file_path = "assets/fifadllzf.xex"
+out_directory_path = "generated/fifadllzf"
+includes = ["config/dll_functions.toml", "config/gap_dll.toml", "config/fifa10_overrides.toml"]

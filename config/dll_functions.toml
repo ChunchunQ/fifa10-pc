@@ -1,0 +1,21 @@
+# functions of fifadllzf.xex without .pdata found by hand (none yet)
+[functions]
+0x826C2FE8 = { size = 0x10 }  # tail branch target, before: 4E800420
+0x826DF440 = { size = 0x4 }  # tail branch target, before: 4BFFFFE4
+0x828F7C08 = { size = 0x18 }  # tail branch target, before: 4E800420
+0x828F7C20 = { size = 0x18 }  # tail branch target, before: 4E800420
+0x829DF4E8 = { size = 0x14 }  # tail branch target, before: 483F454C
+0x82B17F20 = { size = 0xC }  # tail branch target, before: 4E800420
+0x82CD21D8 = { size = 0x8 }  # tail branch target, before: 4BFFEF8C
+0x82DD3A30 = { size = 0x8 }  # tail branch target, before: 4E800420
+0x83112CD0 = { size = 0x8 }  # tail branch target, before: 486DA264
+0x8311F9E0 = { size = 0x4 }  # tail branch target, before: 4BFFDC54
+0x8312C1A0 = { size = 0x28 }  # tail branch target, before: 4BFFFFE4
+0x83579B48 = { size = 0x14 }  # tail branch target, before: 4805CE4C
+0x8357AC38 = { size = 0xC }  # tail branch target, before: 48056CCC
+0x8357B090 = { size = 0x4 }  # tail branch target, before: 48056ECC
+0x835D1900 = { size = 0x4 }  # tail branch target, before: 4BFFFD94
+0x837CC4A0 = { size = 0x10 }  # tail branch target, before: 480002BC
+0x837D2658 = { size = 0x4 }  # tail branch target, before: 4BFFF4DC
+0x837E5A10 = { size = 0x10 }  # tail branch target, before: 4E800420
+0x837D1CD8 = { size = 0x8 }  # tail branch target, before: 4BFFBF1C
